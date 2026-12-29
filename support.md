@@ -1,43 +1,54 @@
 # Bounceline Support
 
-Bounceline is a one-touch arcade game: tap for a quick hop, hold and release for a wide arc,
-and ride whichever block you land on until you launch again.
+Bounceline is a one-touch arcade game: tap for a quick hop, hold and release for a wide arc, and ride whichever block you land on until you launch again.
 
-## Common questions
+## Playing
 
-**How do I play?**
-Tap anywhere for a steep hop to the opposite row. Hold and release for a wide arc — the longer
-you hold, the farther you go, up to a cap. Land dead-center on a block for a Perfect; miss the
-gap and the run ends (unless you have a Ghost Save banked).
+**How do I play?**  
+Tap anywhere for a quick, steep hop to the other row. Hold and release for a curved arc; the longer you hold, the farther it flies. Land between the two marks for a Perfect. Miss a block and the run ends, unless a Ghost Save rescues you.
 
-**What do the power-ups do?**
-Slow-Mo eases block timing, Coin Rush adds bonus coins per landing, Wide Blocks gives extra
-landing margin, Fever doubles points, Ghost Save rescues you from one miss, and Shield absorbs
-one spike hit. Tap a power-up in the tray during a run to activate it — earned pickups are used
-before purchased ones.
+**What do the power-ups do?**  
+Slow-Mo slows the rows, Coin Rush adds coins on every landing, Wide Blocks makes landing easier and Fever doubles points. Tap a slot in the bar at the bottom to use one. Ghost Save and Shield are picked up during a run and trigger on their own: Ghost Save rescues a miss, and Shield protects you from a spike block.
 
-**How do Ghost Save tokens work?**
-A banked Ghost Save token lets you continue in place (with your combo reset) after a miss,
-once per run. Tokens are bought with coins in the Store — they're no longer earned automatically
-during play.
+**Can I continue a run?**  
+Yes, by spending coins; the price doubles each time in the same run, up to 6,400 coins. Your first continue is free, once, on a run that ends close to your best. There are no continues in the Daily Run.
 
-**I bought a coin pack but my balance didn't update.**
-Force-quit and relaunch the app; your balance is saved locally and should reflect the purchase.
-If it still looks wrong, check Settings ▸ [your name] ▸ iCloud is signed in on the device where
-you made the purchase, and try again — App Store purchases can occasionally take a moment to
-finish processing.
+**What is the Daily Run?**  
+One course a day, the same for everyone, with a new one at 00:00 UTC. Play as often as you like; your best counts. It unlocks after the tutorial.
 
-**Game Center isn't showing my scores.**
-Game Center is optional. Make sure you're signed in via iOS Settings ▸ Game Center, then relaunch
-Bounceline — leaderboard and achievement submissions happen automatically in the background once
-you're signed in.
+## Purchases
 
-**Sound or haptics stopped working mid-session.**
-Check Settings inside the app — Music, Sound Effects, and Haptics each have their own toggle.
-If a toggle is on but still silent, try force-quitting and relaunching the app.
+**How do I get my purchases back?**  
+Open the Store, go to Featured and tap **Restore Purchases** at the bottom, signed in with the Apple Account you bought with. It restores the Coin Doubler and the Starter Pack ball skin.
 
-**How do I turn off music but keep sound effects (or vice versa)?**
-Settings has separate toggles for Music and Sound Effects — turn either one off independently.
+**What is the Coin Doubler?**  
+A one-time purchase that doubles the coins you earn by playing. It doesn't double goal rewards, level rewards, the daily bonus or coins you buy.
+
+**What is the Starter Pack?**  
+A one-time purchase, one per player: an exclusive ball skin, 1,500 coins and one each of three power-ups.
+
+**Can coins be restored?**  
+Coin packs can't be restored from the App Store. Your coin balance syncs through iCloud, so stay signed in to iCloud to keep it when you reinstall or change device.
+
+**I bought something and it didn't arrive.**  
+Force-quit and reopen the app; a purchase can take a moment to finish. For the Coin Doubler or Starter Pack, then tap Restore Purchases. Still missing? Email us.
+
+**How do I ask for a refund?**  
+Refunds are handled by Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com).
+
+## Sync and settings
+
+**My progress isn't on my other device.**  
+Check that both devices are signed in to the same Apple Account with iCloud on. The first sync on a new device can take a little while; close the app and open it again.
+
+**Game Center isn't showing my scores.**  
+Game Center is optional. Sign in under iOS Settings ▸ Game Center, then reopen Bounceline.
+
+**How do reminders work?**  
+They are off until you turn them on. You get at most one a day, never on a day you've already played the Daily Run. Change the time or switch them off in the app's Settings.
+
+**Sound or vibration stopped working.**  
+Music, Sound Effects and Haptics each have their own switch in the app's Settings. If a switch is on and there is still nothing, force-quit and reopen the app.
 
 ## Still stuck?
 

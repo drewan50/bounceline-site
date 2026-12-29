@@ -1,50 +1,41 @@
 # Bounceline Privacy Policy
 
-*Last updated: July 2026*
+_Last updated: December 2026_
 
-Bounceline stores your game data — score, stage progress, coin balance, settings, and owned
-cosmetics/power-ups — only on your device and, if you're signed into iCloud, in your own iCloud
-account. We do not run any servers, collect any data ourselves, or share anything with third
-parties. There are no accounts, no sign-in, and no analytics or advertising SDKs anywhere in the
-app.
+Bounceline keeps your game data on your device and, if you're signed in to iCloud, in your own iCloud account. We run no servers and collect no data. There are no accounts with us, no analytics, no advertising and no tracking.
 
-## What the app accesses, and why
+## What is stored on your device
 
-**On-device storage.** Your score, stage, landings, coin balance, and owned cosmetics/power-ups
-are saved locally on your device. This is the only copy we control, and we never see it — it
-never leaves your device to reach us.
+Your progress: scores and statistics, level and goals, coins, the cosmetics and power-ups you own, your Daily Run results, and your settings. One-time purchases you own are remembered so they work offline.
 
-**iCloud (optional, automatic).** If you're signed into iCloud on your device, Bounceline backs
-up and syncs the same data above through Apple's iCloud Key-Value Storage. This is Apple's
-infrastructure, not ours — we have no server in the loop and never receive or see this data. If
-you're not signed into iCloud, the app works exactly the same, entirely locally.
+## iCloud (optional)
 
-**Game Center (optional).** If you choose to sign into Game Center, Apple's own Game Center
-service handles leaderboard scores and achievement unlocks. We don't run any leaderboard servers
-ourselves, and Game Center sign-in is entirely optional — the game is fully playable without it.
+If you're signed in to iCloud, Bounceline syncs your progress and most settings using Apple's iCloud key-value storage, so you have them on another device or after reinstalling. So that coins add up correctly across devices, this includes a random ID for each install and the transaction numbers of coin and Starter Pack purchases. It is Apple's service and your own account; we can't see any of it. Without iCloud the game works the same, on that device only.
 
-**In-App Purchases.** Coin packs are processed entirely by Apple's App Store using your Apple ID
-payment method. We never see your payment information, and no purchase data is transmitted to
-us.
+## Game Center (optional)
 
-## What we don't do
+If you sign in to Game Center, Bounceline sends your scores and achievements to Apple, which shows them to other players according to your Game Center settings. The game is fully playable without it.
 
-- No accounts, no sign-in required, no user profiles
-- No analytics, crash reporting, or usage tracking
-- No advertising, and no advertising SDKs of any kind
-- No data sharing with third parties, because there's no data leaving your device (or your own
-  iCloud account) to share
+## Purchases
+
+Purchases are made through Apple's App Store. We never see your payment details.
+
+## Photos, sharing and reminders
+
+If you use your own photo as the background, you pick it with Apple's photo picker. The photo stays on your device and is never uploaded. If you save a result image, the app asks only for permission to add it to your library. Sharing a result is always your choice, and it includes a link to the App Store. Reminders are notifications scheduled on your device; no server is involved.
 
 ## Deleting your data
 
-Deleting the app removes all data stored locally on your device. Data backed up to your iCloud
-account can be managed or removed via Settings ▸ [your name] ▸ iCloud ▸ Manage Account Storage
-on your device.
+Deleting the app removes the data stored on your device. Data in your iCloud account can be managed in Settings ▸ [your name] ▸ iCloud.
+
+## Children
+
+Bounceline collects no personal data from anyone, including children.
 
 ## Changes to this policy
 
-If this policy ever changes, the update will be posted here with a new "last updated" date.
+If this policy changes, the update is posted here with a new date.
 
 ## Contact
 
-Questions about this policy: **SundaySpinSupport@gmail.com**
+Questions: **SundaySpinSupport@gmail.com**
